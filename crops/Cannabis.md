@@ -25,7 +25,7 @@ Craft a Joint with 2 Paper and 1 Dried Cannabis Bud.
 
 ![cannabisRecipeJoint.png](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/cannabisRecipeJoint.png)
 
-Craft a Blunt with 3 [[Tobacco|Dried Tobacco]], 3 Dried Cannabis Buds and 3 Paper.
+Craft a Blunt with 3 [[Dried Tobacco|Tobacco]], 3 Dried Cannabis Buds and 3 Paper.
 
 ![cannabisRecipeBlunt.png](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/cannabisRecipeBlunt.png)
 

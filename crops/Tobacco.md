@@ -29,7 +29,7 @@ Craft a Cigar with 6 Dried Tobacco and 3 Paper.
 
 ![tobaccoRecipeCigar.png](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/tobaccoRecipeCigar.png)
 
-Craft a Blunt with 3 Dried Tobacco, 3 Dried [[Cannabis|Cannabis Buds]] and 3 Paper.
+Craft a Blunt with 3 Dried Tobacco, 3 Dried [[Cannabis Buds|Cannabis]] and 3 Paper.
 
 ![cannabisRecipeBlunt.png](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/cannabisRecipeBlunt.png)
 
