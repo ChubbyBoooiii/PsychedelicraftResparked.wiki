@@ -1,6 +1,6 @@
 # Coca
 
-![Coca](../images/crops/cocaOverview.png)
+![Coca](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/cocaOverview.png)
 
 ## Obtaining
 ### Natural Generation
@@ -23,18 +23,18 @@ Only fully-grown segments drop anything worth harvesting - each one yields 2-6 C
 ### Crafting
 Craft Cocaine Powder with 1 Dried Coca Leaf.
 
-![cocaRecipeCocainePowder.png](../images/crops/cocaRecipeCocainePowder.png)
+![cocaRecipeCocainePowder.png](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/cocaRecipeCocainePowder.png)
 
 Fill an empty [Syringe] with Cocaine Powder and a Water Bucket to get a Cocaine-filled Syringe.
 
-![cocaRecipeCocaineSyringe.png](../images/crops/cocaRecipeCocaineSyringe.png)
+![cocaRecipeCocaineSyringe.png](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/cocaRecipeCocaineSyringe.png)
 
 ### Drying
 9 Coca Leaves give 3 Dried Coca Leaves.
 
-![cocaRecipeDriedLeaves.png](../images/crops/cocaRecipeDriedLeaves.png)
+![cocaRecipeDriedLeaves.png](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/cocaRecipeDriedLeaves.png)
 
 ### Fluid Crafting
 Coca Tea can be crafted in a [Vat], 7 Coca Leaves with 4000mb of Water gives 4000mb of Coca Tea.
 
-![cocaRecipeVatCocaTea.png](../images/crops/cocaRecipeVatCocaTea.png)
+![cocaRecipeVatCocaTea.png](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/cocaRecipeVatCocaTea.png)

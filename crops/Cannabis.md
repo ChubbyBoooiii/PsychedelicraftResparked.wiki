@@ -1,6 +1,6 @@
 # Cannabis
 
-![Cannabis](../images/crops/cannabisOverview.png)
+![Cannabis](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/cannabisOverview.png)
 
 ## Obtaining
 ### Natural Generation
@@ -23,26 +23,26 @@ Only fully-grown segments drop anything worth harvesting - each one yields 0-2 C
 ### Crafting
 Craft a Joint with 2 Paper and 1 Dried Cannabis Bud.
 
-![cannabisRecipeJoint.png](../images/crops/cannabisRecipeJoint.png)
+![cannabisRecipeJoint.png](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/cannabisRecipeJoint.png)
 
 Craft a Blunt with 3 Dried [Tobacco], 3 Dried Cannabis Buds and 3 Paper.
 
-![cannabisRecipeBlunt.png](../images/crops/cannabisRecipeBlunt.png)
+![cannabisRecipeBlunt.png](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/cannabisRecipeBlunt.png)
 
 Craft a Hash Muffin with 6 Dried Cannabis Leaves, 2 Wheat and 1 Cocoa Bean.
 
-![cannabisRecipeHashMuffin.png](../images/crops/cannabisRecipeHashMuffin.png)
+![cannabisRecipeHashMuffin.png](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/cannabisRecipeHashMuffin.png)
 
 ### Drying
 9 Cannabis Leaves give 3 Dried Cannabis Leaves.
 
-![cannabisRecipeDriedLeaves.png](../images/crops/cannabisRecipeDriedLeaves.png)
+![cannabisRecipeDriedLeaves.png](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/cannabisRecipeDriedLeaves.png)
 
 9 Cannabis Buds give 3 Dried Cannabis Buds.
 
-![cannabisRecipeDriedBuds.png](../images/crops/cannabisRecipeDriedBuds.png)
+![cannabisRecipeDriedBuds.png](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/cannabisRecipeDriedBuds.png)
 
 ### Fluid Crafting
 Cannabis Tea can be crafted in a [Vat], 7 Cannabis Leaves with 4000mb of Water gives 4000mb of Cannabis Tea.
 
-![cannabisRecipeVatCannabisTea.png](../images/crops/cannabisRecipeVatCannabisTea.png)
+![cannabisRecipeVatCannabisTea.png](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/cannabisRecipeVatCannabisTea.png)

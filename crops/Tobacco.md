@@ -1,6 +1,6 @@
 # Tobacco
 
-![Tobacco](../images/crops/tobaccoOverview.png)
+![Tobacco](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/tobaccoOverview.png)
 
 ## Obtaining
 ### Natural Generation
@@ -23,21 +23,21 @@ Only fully-grown segments drop anything worth harvesting - each one yields 3-8 T
 ### Crafting
 Craft 4 Cigarettes with 2 Paper and 1 Dried Tobacco.
 
-![tobaccoRecipeCigarette.png](../images/crops/tobaccoRecipeCigarette.png)
+![tobaccoRecipeCigarette.png](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/tobaccoRecipeCigarette.png)
 
 Craft a Cigar with 6 Dried Tobacco and 3 Paper.
 
-![tobaccoRecipeCigar.png](../images/crops/tobaccoRecipeCigar.png)
+![tobaccoRecipeCigar.png](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/tobaccoRecipeCigar.png)
 
 Craft a Blunt with 3 Dried Tobacco, 3 Dried [Cannabis](Cannabis) Buds and 3 Paper.
 
-![cannabisRecipeBlunt.png](../images/crops/cannabisRecipeBlunt.png)
+![cannabisRecipeBlunt.png](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/cannabisRecipeBlunt.png)
 
 Craft Harmonium with 1 Dye, 1 Glowstone Dust and 1 Dried Tobacco. Any of the 16 dye colours can be used, each giving a different coloured Harmonium. Harmonium's recipe can be disabled in the [config].
 
-![tobaccoRecipeHarmonium.gif](../images/crops/tobaccoRecipeHarmonium.gif)
+![tobaccoRecipeHarmonium.gif](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/tobaccoRecipeHarmonium.gif)
 
 ### Drying
 9 Tobacco Leaves give 3 Dried Tobacco.
 
-![tobaccoRecipeDriedTobacco.png](../images/crops/tobaccoRecipeDriedTobacco.png)
+![tobaccoRecipeDriedTobacco.png](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/tobaccoRecipeDriedTobacco.png)

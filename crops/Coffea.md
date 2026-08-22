@@ -1,6 +1,6 @@
 # Coffea
 
-![Coffea](../images/crops/coffeaOverview.png)
+![Coffea](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/coffeaOverview.png)
 
 ## Obtaining
 ### Natural Generation
@@ -23,14 +23,14 @@ Coffea doesn't have a separate seed item - Coffea Cherries are planted directly,
 ### Smelting
 Smelt Coffea Cherries in a furnace to get Coffee Beans.
 
-![coffeaRecipeSmeltCoffeeBeans.png](../images/crops/coffeaRecipeSmeltCoffeeBeans.png)
+![coffeaRecipeSmeltCoffeeBeans.png](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/coffeaRecipeSmeltCoffeeBeans.png)
 
 ### Crafting
 Fill an empty [Syringe] with 2 Coffee Beans and a Water Bucket to get a Caffeine-filled Syringe.
 
-![coffeaRecipeCaffeineSyringe.png](../images/crops/coffeaRecipeCaffeineSyringe.png)
+![coffeaRecipeCaffeineSyringe.png](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/coffeaRecipeCaffeineSyringe.png)
 
 ### Fluid Crafting
 Coffee can be crafted in a [Vat], 7 Coffee Beans with 4000mb of Water gives 4000mb of Coffee.
 
-![CoffeaRecipeVatCoffee.png](../images/crops/CoffeaRecipeVatCoffee.png)
+![CoffeaRecipeVatCoffee.png](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/CoffeaRecipeVatCoffee.png)
