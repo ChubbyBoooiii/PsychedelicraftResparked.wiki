@@ -11,4 +11,6 @@
 - [[Tobacco]]
 
 ## Blocks
+- [[Barrel]]
 - [[Drying Table]]
+- [[Vat]]
