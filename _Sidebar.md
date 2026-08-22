@@ -4,5 +4,7 @@
 - [[Cannabis]]
 - [[Coca]]
 - [[Coffea]]
+- [[Grapes]]
 - [[Hops]]
+- [[Juniper]]
 - [[Tobacco]]

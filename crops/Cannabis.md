@@ -7,9 +7,9 @@
 
 Cannabis grows wild in **Plains** and **Forest** biomes, with roughly a 4% chance per chunk to spawn a patch (it will never spawn in a Cold or Hills-type biome). Each patch is a cluster of already fully-grown plants scattered around a point, and will only take root on grass.
 
-Crop generation can be toggled off via the [config], so if you can't find any, it may be disabled.
+Crop generation can be toggled off via the [[Config]], so if you can't find any, it may be disabled.
 
-If you don't want to search for it, Cannabis Seeds can also be bought from a [Herbalist Villager] for 2-8 emeralds.
+If you don't want to search for it, Cannabis Seeds can also be bought from a [[Herbalist Villager]] for 2-8 emeralds.
 
 ### Farming
 
@@ -25,7 +25,7 @@ Craft a Joint with 2 Paper and 1 Dried Cannabis Bud.
 
 ![cannabisRecipeJoint.png](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/cannabisRecipeJoint.png)
 
-Craft a Blunt with 3 Dried [Tobacco], 3 Dried Cannabis Buds and 3 Paper.
+Craft a Blunt with 3 [[Tobacco|Dried Tobacco]], 3 Dried Cannabis Buds and 3 Paper.
 
 ![cannabisRecipeBlunt.png](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/cannabisRecipeBlunt.png)
 
@@ -43,6 +43,6 @@ Craft a Hash Muffin with 6 Dried Cannabis Leaves, 2 Wheat and 1 Cocoa Bean.
 ![cannabisRecipeDriedBuds.png](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/cannabisRecipeDriedBuds.png)
 
 ### Fluid Crafting
-Cannabis Tea can be crafted in a [Vat], 7 Cannabis Leaves with 4000mb of Water gives 4000mb of Cannabis Tea.
+Cannabis Tea can be crafted in a [[Vat]], 7 Cannabis Leaves with 4000mb of Water gives 4000mb of Cannabis Tea.
 
 ![cannabisRecipeVatCannabisTea.png](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/cannabisRecipeVatCannabisTea.png)

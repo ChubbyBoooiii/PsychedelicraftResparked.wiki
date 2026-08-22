@@ -7,9 +7,9 @@
 
 Coca grows wild in **Plains** and **Forest** biomes, with roughly a 2% chance per chunk to spawn a patch (it will never spawn in a Cold, Hills, or Sparse-type biome). Each patch is a cluster of already fully-grown plants scattered around a point, and will only take root on grass.
 
-Crop generation can be toggled off via the [config], so if you can't find any, it may be disabled.
+Crop generation can be toggled off via the [[Config]], so if you can't find any, it may be disabled.
 
-If you don't want to search for it, Coca Seeds can also be bought from a [Herbalist Villager] for 5-10 emeralds.
+If you don't want to search for it, Coca Seeds can also be bought from a [[Herbalist Villager]] for 5-10 emeralds.
 
 ### Farming
 
@@ -25,7 +25,7 @@ Craft Cocaine Powder with 1 Dried Coca Leaf.
 
 ![cocaRecipeCocainePowder.png](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/cocaRecipeCocainePowder.png)
 
-Fill an empty [Syringe] with Cocaine Powder and a Water Bucket to get a Cocaine-filled Syringe.
+Fill an empty [[Syringe]] with Cocaine Powder and a Water Bucket to get a Cocaine-filled Syringe.
 
 ![cocaRecipeCocaineSyringe.png](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/cocaRecipeCocaineSyringe.png)
 
@@ -35,6 +35,6 @@ Fill an empty [Syringe] with Cocaine Powder and a Water Bucket to get a Cocaine-
 ![cocaRecipeDriedLeaves.png](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/cocaRecipeDriedLeaves.png)
 
 ### Fluid Crafting
-Coca Tea can be crafted in a [Vat], 7 Coca Leaves with 4000mb of Water gives 4000mb of Coca Tea.
+Coca Tea can be crafted in a [[Vat]], 7 Coca Leaves with 4000mb of Water gives 4000mb of Coca Tea.
 
 ![cocaRecipeVatCocaTea.png](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/cocaRecipeVatCocaTea.png)
