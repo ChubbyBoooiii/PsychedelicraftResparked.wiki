@@ -7,4 +7,8 @@
 - [[Grapes]]
 - [[Hops]]
 - [[Juniper]]
+- [[Peyote]]
 - [[Tobacco]]
+
+## Blocks
+- [[Drying Table]]
