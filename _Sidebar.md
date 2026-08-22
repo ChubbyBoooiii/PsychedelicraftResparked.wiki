@@ -12,5 +12,6 @@
 
 ## Blocks
 - [[Barrel]]
+- [[Distillery]]
 - [[Drying Table]]
 - [[Vat]]
