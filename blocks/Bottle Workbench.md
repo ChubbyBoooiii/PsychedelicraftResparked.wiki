@@ -4,7 +4,7 @@
 
 The Bottle Workbench is where Bottles are made and labelled. It has two tabs on the right edge of its GUI: **Bottle Crafting** and **Labelling**.
 
-Craft one with 1 Glass (any colour) on top of 1 Crafting Table.
+Craft one with 1 Glass (any colour) on top of 1 Crafting Table. When placed, the side with the display bottles faces you.
 
 ![bottleWorkbenchRecipe.png](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/blocks/bottleWorkbenchRecipe.png)
 
