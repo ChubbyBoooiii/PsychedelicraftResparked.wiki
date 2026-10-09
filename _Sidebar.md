@@ -12,6 +12,9 @@
 
 ## Blocks
 - [[Barrel]]
+- [[Bottle Workbench]]
 - [[Distillery]]
 - [[Drying Table]]
 - [[Vat]]
+
+## [[Commands]]

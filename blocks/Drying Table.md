@@ -26,7 +26,7 @@ Hovering over the progress bar shows how far along the current batch is, and an 
 
 ![dryingTableGuiProgressTooltip.png](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/blocks/dryingTableGuiProgressTooltip.png)
 
-At 100% Total Speed, a batch takes 100 seconds (2000 ticks) by default - this can be changed by a server admin in the [[Config]]. Once a batch finishes, 1 item is consumed from each of the 9 input slots, the dried result is added to the output slot, and a small amount of XP is granted.
+At 100% Total Speed, a batch takes 3 minutes (3600 ticks) by default - this can be changed by a server admin in the [[Config]]. Once a batch finishes, 1 item is consumed from each of the 9 input slots, the dried result is added to the output slot, and a small amount of XP is granted.
 
 ### Hopper Automation
 
@@ -41,5 +41,5 @@ The Drying Table can be automated with hoppers. Hoppers feeding in from above (n
 | [[Tobacco Leaf\|Tobacco]] | 3x Dried Tobacco          |
 | [[Coca Leaf\|Coca]] | 3x Dried Coca Leaves      |
 | [[Peyote]] | 3x Dried Peyote           |
-| Brown Mushroom | 3x Brown Magic Mushhrooms |
+| Brown Mushroom | 3x Brown Magic Mushrooms |
 | Red Mushroom | 3x Red Magic Mushrooms   |
