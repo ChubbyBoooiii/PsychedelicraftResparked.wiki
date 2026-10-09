@@ -17,4 +17,13 @@
 - [[Drying Table]]
 - [[Vat]]
 
-## [[Commands]]
+## Items
+- [[Drink Containers]]
+- [[Smoking Items]]
+- [[Syringe]]
+
+## Other
+- [[Commands]]
+- [[Config]]
+- [[Herbalist Villager]]
+- [[Rifts]]

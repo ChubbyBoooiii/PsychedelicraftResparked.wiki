@@ -21,6 +21,6 @@ Only fully-grown segments drop anything worth harvesting - each one yields 0-4 H
 
 ## Usage
 ### Fluid Crafting
-Bitter Wheat Wort can be crafted in a [[Vat]], 5 Wheat and 2 Hop Cones with Water (the Vat needs to be filled to the top) gives Bitter Wheat Wort. This can then be fermented in the Vat up to 2 times to make beer, or fermented in a [[Distillery]] or matured in a [[Barrel]].
+Bitter Wheat Wort can be crafted in a [[Vat]], 5 Wheat and 2 Hop Cones with Water (the Vat needs to be filled to the top) gives Bitter Wheat Wort. This can then be fermented in the Vat up to 2 times to make beer, or distilled in a [[Distillery]] or matured in a [[Barrel]].
 
 ![hopsRecipeVatBitterWheatWort.png](https://raw.githubusercontent.com/wiki/ChubbyBoooiii/PsychedelicraftResparked/images/crops/hopsRecipeVatBitterWheatWort.png)
